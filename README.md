@@ -3,7 +3,7 @@ Salon Experiment & Causal Analysis
 
 "Salon Experiment & Causal Analysis" (project-cover.png)
 
-A data analytics project evaluating the impact of a business change at a fictional salon and spa chain in Coimbatore using A/B testing concepts and Difference-in-Differences (DiD) analysis.
+A practical data analytics project evaluating the impact of a business change at a fictional salon and spa chain in Coimbatore using A/B testing concepts and Difference-in-Differences (DiD) analysis.
 
 Project Overview
 
@@ -13,7 +13,7 @@ The analysis compares Treatment and Control groups across Pre and Post periods.
 
 Business Problem
 
-A fictional salon and spa chain in Coimbatore introduced a business change and claimed that it improved performance. The objective is to evaluate the available data and estimate the intervention's impact.
+A fictional salon and spa chain in Coimbatore introduced a business change and claimed that it improved performance. This project evaluates the available data to estimate the intervention's impact.
 
 Dataset
 
@@ -22,9 +22,9 @@ Dataset
 - 11 Treatment outlets
 - 11 Control outlets
 - Pre and Post periods
-- Synthetic dataset created for this project
+- Synthetic educational dataset
 
-Note: This is a synthetic educational dataset, not real customer or business data.
+Note: This dataset is synthetic and does not represent real customer or business records.
 
 Methodology
 
@@ -39,12 +39,12 @@ Methodology
 Key Results
 
 Metric| Result
-Treatment group outlets| 11
-Control group outlets| 11
+Treatment outlets| 11
+Control outlets| 11
 SRM p-value| 1.000
 Treatment revenue increase| ₹3,290.91
 Control revenue increase| ₹800.00
-DiD estimated effect| ₹2,490.91
+Estimated DiD effect| ₹2,490.91
 DiD p-value| Approximately 0.003
 
 The estimated DiD effect is positive, suggesting that the intervention may have increased average revenue by approximately ₹2,490.91.
@@ -56,15 +56,13 @@ Statistical Interpretation
 - The DiD model estimated a positive treatment effect.
 - Only one pre-treatment time point is available, so the parallel-trends assumption cannot be tested.
 
-Important limitation: The results are based on synthetic data. The estimated effect should not be treated as definitive causal proof.
+Important limitation: These results are based on synthetic data. The estimated effect should not be treated as definitive causal proof.
 
 Repository Structure
 
 Salon-Experiment-Causal-Analysis/
-│
 ├── data/
 │   └── salon_experiment_synthetic_dataset.csv
-│
 ├── Salon_Experiment_Analysis.ipynb
 ├── Salon_Experiment_Causal_Analysis_Report.docx
 ├── requirements.txt
@@ -83,11 +81,11 @@ Technologies Used
 
 How to Run
 
-Install the required packages:
+Install the required dependencies:
 
 pip install -r requirements.txt
 
-Open "Salon_Experiment_Analysis.ipynb" in Jupyter Notebook or Google Colab and run the cells.
+Open "Salon_Experiment_Analysis.ipynb" in Jupyter Notebook or Google Colab and execute the cells.
 
 Project Files
 
@@ -95,6 +93,7 @@ Project Files
 - Dataset: Synthetic salon experiment data.
 - Report: Detailed project findings and interpretation.
 - Requirements: Python dependencies.
+- Cover Image: Project banner.
 
 Author
 
