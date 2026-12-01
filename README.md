@@ -1,3 +1,4 @@
+![Salon Experiment & Causal Analysis](project-cover.png)
 Salon Experiment & Causal Analysis
 
 A data science project that evaluates whether a business change improved the performance of a fictional salon chain in Coimbatore using A/B testing and Difference-in-Differences (DiD) analysis.
