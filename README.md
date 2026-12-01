@@ -1,40 +1,95 @@
-# Salon Experiment & Causal Analysis
+Salon Experiment & Causal Analysis
 
-End-to-end data science project for a fictional 22-outlet salon and spa chain in Coimbatore.
+"Project Cover" (project-cover.png)
 
-> **Data notice:** All records are synthetic and generated for educational purposes. They do not represent a real salon, business, or customer.
+A Data Science Project | A/B Testing | Causal Inference | Business Analytics
 
-## Project objectives
-- Clean appointment and retail-sales data, including inconsistent service labels and walk-in records.
-- Distinguish no-shows from advance cancellations.
-- Design and evaluate an A/B experiment.
-- Check sample-ratio mismatch (SRM) and randomisation balance.
-- Estimate treatment effects with confidence intervals.
-- Evaluate a historical initiative using Difference-in-Differences (DiD) and inspect pre-trends.
-- Explore segment effects and regression adjustment.
+Project Overview
 
-## Files
-- `Salon_Experiment_Analysis.ipynb` — Python analysis notebook.
-- `Salon_Experiment_Causal_Analysis_Report.docx` — project report and decision recommendation.
-- `Salon_Experiment_Synthetic_Dataset.zip` — synthetic CSV data and data dictionary.
+This project analyzes whether a business change introduced by a fictional salon and spa chain in Coimbatore actually improved business performance or whether the apparent improvement was caused by seasonal trends and other external factors.
 
-## Run the notebook
-1. Download or clone this repository.
-2. Ensure Python 3.10+ is installed.
-3. Install dependencies:
+The project uses data science and statistical analysis techniques to evaluate business performance and estimate the impact of the change.
 
-   ```bash
-   pip install -r requirements.txt
-   ```
+Business Problem
 
-4. Keep the dataset ZIP beside the notebook and extract it. The extracted folder should be named `Salon_Experiment_Synthetic_Dataset`.
-5. Open the notebook in Jupyter Notebook, JupyterLab, or Google Colab and run all cells from top to bottom.
+A fictional salon and spa chain operating across 22 outlets introduced a business change and reported improved results.
 
-## Main tools
-Python, pandas, NumPy, Matplotlib, SciPy, statsmodels, Jupyter Notebook.
+However, the business had not verified whether the improvement was genuinely caused by the change.
 
-## Important interpretation notes
-- The dataset is simulated; findings are demonstrations, not real business evidence.
-- The A/B experiment is evaluated on the supplied synthetic assignment. A real rollout should randomise at customer level and ensure complete follow-up.
-- The historical DiD retention result has a pre-trend warning and should not be treated as definitive causal evidence.
-- The recommendation in the report is a cautious monitored pilot, subject to validation with real customer-level outcomes.
+The goal is to use data-driven methods to measure the actual impact and support better business decisions.
+
+Project Objectives
+
+- Understand and clean appointment and sales data.
+- Analyze business performance before and after the change.
+- Design and evaluate an A/B testing framework.
+- Check Sample Ratio Mismatch (SRM).
+- Estimate treatment effects.
+- Apply Difference-in-Differences (DiD) analysis.
+- Examine pre-treatment trends.
+- Analyze performance across customer and business segments.
+- Use statistical methods to support conclusions.
+
+Methodology
+
+1. Data Preparation: Inspect, clean, and organize the available datasets.
+2. Exploratory Data Analysis: Identify patterns, trends, and business performance indicators.
+3. A/B Testing: Compare treatment and control groups.
+4. Statistical Testing: Evaluate whether observed differences are statistically meaningful.
+5. Causal Analysis: Apply Difference-in-Differences and regression techniques where appropriate.
+6. Business Insights: Interpret findings and develop recommendations.
+
+Tools & Technologies
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- SciPy
+- Statsmodels
+- Jupyter Notebook
+
+Repository Contents
+
+File| Description
+"README.md"| Project documentation
+"project-cover.png"| Project cover image
+"Salon_Experiment_Causal_Analysis_Report.docx"| Project report
+"requirements.txt"| Python dependencies
+
+Installation
+
+Clone the repository:
+
+git clone https://github.com/gky11432-ai/Salon-Experiment-Causal-Analysis.git
+
+Move into the project folder:
+
+cd Salon-Experiment-Causal-Analysis
+
+Install dependencies:
+
+pip install -r requirements.txt
+
+Expected Outcomes
+
+- Understand the impact of a business intervention.
+- Distinguish genuine improvement from seasonal changes.
+- Evaluate experimental results using statistical methods.
+- Provide evidence-based business recommendations.
+
+Project Information
+
+Project: Salon Experiment & Causal Analysis
+
+Industry: Beauty & Wellness
+
+Location: Coimbatore, Tamil Nadu, India
+
+Category: Data Science & Business Analytics
+
+Author: Gaurav Kumar Yadav
+
+---
+
+This project is an educational case study based on a fictional salon and spa business.
