@@ -1,15 +1,19 @@
 ![Salon Experiment & Causal Analysis](project-cover.png)
 Salon Experiment & Causal Analysis
 
-A data science project that evaluates whether a business change improved the performance of a fictional salon chain in Coimbatore using A/B testing and Difference-in-Differences (DiD) analysis.
+"Salon Experiment & Causal Analysis" (project-cover.png)
+
+A data analytics project evaluating the impact of a business change at a fictional salon and spa chain in Coimbatore using A/B testing concepts and Difference-in-Differences (DiD) analysis.
 
 Project Overview
 
-The objective is to measure the impact of a business intervention on salon revenue and operational performance while distinguishing the observed improvement from general changes over time.
+This project investigates whether a business intervention improved salon revenue or whether the observed increase could be explained by general changes over time.
+
+The analysis compares Treatment and Control groups across Pre and Post periods.
 
 Business Problem
 
-A fictional salon chain introduced a business change and reported improved results. This project investigates whether the improvement is supported by data.
+A fictional salon and spa chain in Coimbatore introduced a business change and claimed that it improved performance. The objective is to evaluate the available data and estimate the intervention's impact.
 
 Dataset
 
@@ -18,34 +22,41 @@ Dataset
 - 11 Treatment outlets
 - 11 Control outlets
 - Pre and Post periods
+- Synthetic dataset created for this project
 
-Key variables include revenue, appointments, average service value, and product revenue.
+Note: This is a synthetic educational dataset, not real customer or business data.
 
 Methodology
 
 1. Data loading and quality checks
-2. Exploratory Data Analysis (EDA)
+2. Treatment and Control group validation
 3. Sample Ratio Mismatch (SRM) check
-4. Post-period Welch's t-test
-5. Difference-in-Differences (DiD) regression
-6. Interpretation and limitations
+4. Exploratory Data Analysis (EDA)
+5. Post-period Welch's t-test
+6. Difference-in-Differences (DiD) analysis
+7. Interpretation and limitations
 
 Key Results
 
-- Treatment outlets had an average post-period revenue of ₹16,254.55.
-- Control outlets had an average post-period revenue of ₹13,727.27.
-- Welch's t-test p-value: 0.000388.
-- Estimated DiD effect: ₹2,490.91.
-- DiD p-value: approximately 0.003.
-- SRM check found no significant allocation mismatch (p-value = 1.0).
+Metric| Result
+Treatment group outlets| 11
+Control group outlets| 11
+SRM p-value| 1.000
+Treatment revenue increase| ₹3,290.91
+Control revenue increase| ₹800.00
+DiD estimated effect| ₹2,490.91
+DiD p-value| Approximately 0.003
 
-The results suggest a positive treatment effect in this synthetic dataset.
+The estimated DiD effect is positive, suggesting that the intervention may have increased average revenue by approximately ₹2,490.91.
 
-Limitations
+Statistical Interpretation
 
-- The dataset is synthetic and created for educational purposes.
-- Only one pre-treatment time point is available, so the parallel trends assumption cannot be tested.
-- The results should not be interpreted as proof of real-world business impact.
+- No significant Sample Ratio Mismatch was detected.
+- The post-period Welch's t-test showed a statistically significant difference between groups.
+- The DiD model estimated a positive treatment effect.
+- Only one pre-treatment time point is available, so the parallel-trends assumption cannot be tested.
+
+Important limitation: The results are based on synthetic data. The estimated effect should not be treated as definitive causal proof.
 
 Repository Structure
 
@@ -56,9 +67,9 @@ Salon-Experiment-Causal-Analysis/
 │
 ├── Salon_Experiment_Analysis.ipynb
 ├── Salon_Experiment_Causal_Analysis_Report.docx
-├── README.md
 ├── requirements.txt
-└── project-cover.png
+├── project-cover.png
+└── README.md
 
 Technologies Used
 
@@ -68,20 +79,29 @@ Technologies Used
 - Matplotlib
 - SciPy
 - Statsmodels
-- Jupyter Notebook / Google Colab
+- Jupyter Notebook
 
 How to Run
 
-1. Clone this repository.
-2. Install dependencies:
+Install the required packages:
 
 pip install -r requirements.txt
 
-3. Open "Salon_Experiment_Analysis.ipynb" in Google Colab or Jupyter Notebook.
-4. Run the notebook cells.
+Open "Salon_Experiment_Analysis.ipynb" in Jupyter Notebook or Google Colab and run the cells.
+
+Project Files
+
+- Notebook: Complete analysis and statistical calculations.
+- Dataset: Synthetic salon experiment data.
+- Report: Detailed project findings and interpretation.
+- Requirements: Python dependencies.
 
 Author
 
-Gaurav Kumar Yadav
+Data Analytics Project
 
-Data Science with Python Analyst Internship Project
+GitHub: "gky11432-ai" (https://github.com/gky11432-ai)
+
+---
+
+Created for practical learning in business analytics, experimentation, and causal inference.
